@@ -1,4 +1,4 @@
-Welcome to the MyCampus-Backend wiki!
+# Welcome to the MyCampus-Backend wiki!
 
 To find documentation on how to install and run the application on your local machine, you can click [here](https://github.com/Citram/MyCampus-Backend/wiki/Installation)!
 
