@@ -34,15 +34,15 @@ You can run your unit tests by simply going to the project's MyCampus-Backend/ d
 If you want to run specific tests, here if how you can test them : 
 
 ` Run all the tests in the animals.tests module
-$ ./manage.py test animals.tests
+$ ./manage.py test animals.tests`
 
-Run all the tests found within the 'animals' package
-$ ./manage.py test animals
+`Run all the tests found within the 'animals' package
+$ ./manage.py test animals`
 
-Run just one test case
-$ ./manage.py test animals.tests.AnimalTestCase
+`Run just one test case
+$ ./manage.py test animals.tests.AnimalTestCase`
 
-Run just one test method
+`Run just one test method
 $ ./manage.py test animals.tests.AnimalTestCase.test_animals_can_speak`
 
 These are the basic commands that you can use to run unit tests, for more documentation on testing with django in more detail, please refer to this tutorial website by clicking [here](https://docs.djangoproject.com/en/3.0/topics/testing/overview/)
