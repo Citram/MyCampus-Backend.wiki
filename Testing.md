@@ -4,6 +4,29 @@ Here is some documentation to help the testing team while testing our applicatio
 
 ## Writing Tests
 
+### Acceptance Tests
+Acceptance testing is done with the behave_django framework.
+
+For each app, create a folder called "features" and inside of this, create another "steps" folder.
+* In the features folder, put the .feature files.
+* In the test folder, put the python test files.
+
+Running Tests:
+Run tests with `python manage.py behave <app>/features` where app is the name of the app. For example, for events, I would put 'events/features'.
+
+Creating Tests:
+* Create your .feature file and put it in the features folder.
+* Run `python manage.py behave <app>/features` and it will tell you which methods you have to implement.
+* Implement the methods and use `assert` to confirm the results of the tests.
+
+Documentation: https://behave-django.readthedocs.io/en/stable/
+
+Examples: https://github.com/Citram/MyCampus-Backend/tree/master/events/features
+* Create New Event and Delete Event
+* These examples also include the use of tables
+* Contact Cyril Yared for any issues or help
+
+
 ### Unit Tests
 
 Django has its own special library for unit testing called `unittest`. You can use it by importing django.test.TestCase
