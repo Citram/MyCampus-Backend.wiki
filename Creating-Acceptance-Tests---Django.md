@@ -80,8 +80,12 @@ If we use Gherkin's default step definition (i.e. `@then(u'a error message "User
 
 Sometimes however, we do not want to alter the Gherkin scripts too much (when attempting to make steps match). For instance, let's say you have two `Given` steps where you are creating users but maybe in the Gherkin script, you want to specify whether these users are authenticated or not. We will still have to different Python "steps" for this. However, I would recommend creating a separate purely Python function to abstract creating a user which both steps can call.
 
+## Help
+
 Documentation: https://behave-django.readthedocs.io/en/stable/
+
 Examples: https://github.com/Citram/MyCampus-Backend/tree/master/events/features
+
 Examples: https://github.com/Citram/MyCampus-Backend/tree/master/users/features
 
 
