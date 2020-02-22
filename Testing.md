@@ -5,6 +5,9 @@ Here is some documentation to help the testing team while testing our applicatio
 ## Writing Tests
 
 ### Acceptance Tests
+
+See [this page](https://github.com/Citram/MyCampus-Backend/wiki/Creating-Acceptance-Tests---Django) for a more thorough tutorial.
+
 Acceptance testing is done with the behave_django framework.
 
 For each app, create a folder called "features" and inside of this, create another "steps" folder.
