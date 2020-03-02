@@ -23,12 +23,12 @@
 ### Browser 2: **Internet Explorer**
 | Event Name | Field to Edit | Before Edit | Desired modification|Result|
 | ---------- | ------------- | ----------- |----------- |------|
-|  sofia      | Event Name    |sofia         |SOFIA|Success|
-|  sofia      | Event Description  |TEST|TEST123|Success|
-|  sofia      | Date  |March 5, 2020 midnight |March 3, 2020 midnight|**No change**|
-|  sofia      | Location|49|49000|**No change**|
-|  sofia      | Fee|30.000|3000.000|Success|
-|  sofia      | Fee|10.000|0000|Success|
+|  SOFIA| Event Name    |SOFIA|aifos|Success|
+|  aifos| Event Description  |TEST|tset|Success|
+|  aifos| Date  |March 5, 2020 midnight |March 3, 2020 midnight|**No change**|
+|  aifos| Location|49|500|**No change**|
+|  aifos| Fee|0.000|101.000|Success|
+|  aifos| Fee|101.000|100|Success|
 
 ### Browser 3: **Firefox**
 | Event Name | Field to Edit | Before Edit | Desired modification|Result|
