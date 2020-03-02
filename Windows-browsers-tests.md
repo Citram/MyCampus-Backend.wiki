@@ -15,8 +15,8 @@
 | ---------- | ------------- | ----------- |----------- |------|
 |  sof       | Event Name    |sof          |sofia       |Success|
 |  sofia      | Event Description  |test |TEST|Success|
-|  sofia      | Date  |March 5, 2020 midnight |March 5, 2020 midnight|No change|
-|  sofia      | Location|49|30|No change|
+|  sofia      | Date  |March 5, 2020 midnight |March 5, 2020 midnight|**No change**|
+|  sofia      | Location|49|30|**No change**|
 |  sofia      | Fee|10.000|20.000|Success|
 |  sofia      | Fee|10.000|30|Success|
 
