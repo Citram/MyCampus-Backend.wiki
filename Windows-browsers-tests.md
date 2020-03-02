@@ -2,13 +2,14 @@
 **Tester**: Sofia Dieguez
 
 **Hardware Specifications**
-* Model: 
-* CPU: 
-* Memory: 
+* Model: Lenovo YOGA 920-13IKB
+* CPU: Intel(R) Core(TM) i7-8550U
+* Memory: 16.0 GB
 
 **Operating System Specification**:
-* OS:
-* Version: 
+* OS: Microsoft Windows Home
+* Version: 10.0.18363
+
 ### Browser 1: **Chrome**
 | Event Name | Field to Edit | Before Edit | After Edit |
 | ---------- | ------------- | ----------- |----------- |
