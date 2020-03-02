@@ -1,15 +1,53 @@
-## **Leave event feature**
+## Tested feature: __Edit event feature__
+**Tester**: 
+
+**Hardware Specifications**
+* Model: 
+* CPU: 
+* Memory: 
+
+**Operating System Specification:
+* OS:
+* Version: 
 ### Browser 1: **Chrome**
-| Try  | Result        |
-| ---- | ------------- |
-|  1   | Content Cell  |
-|  2   | Content Cell  |
-|  3   | Content Cell  |
+| Event Name | Field to Edit | Before Edit | After Edit |
+| ---------- | ------------- | ----------- |----------- |
+|  test1     | Content Cell  |Content Cell |Content Cell|
+|  test1     | Content Cell  |Content Cell |Content Cell|
+|  test1     | Content Cell  |Content Cell |Content Cell|
 
-### Browser 1: **Internet Explorer**
+### Browser 2: **Internet Explorer**
 
-### Browser 1: **Firefox**
+### Browser 3: **Firefox**
 
-## **Edit event feature**
+## **Leave event feature**
+**Tester**: 
+
+**Hardware Specifications**
+* Model: 
+* CPU: 
+* Memory: 
+
+**Operating System Specification:
+* OS:
+* Version: 
+
+### Browser 1: **Chrome**
+### Browser 2: **Internet Explorer**
+### Browser 3: **Firefox**
 
 ## **Join event feature**
+**Tester**: 
+
+**Hardware Specifications**
+* Model: 
+* CPU: 
+* Memory: 
+
+**Operating System Specification:
+* OS:
+* Version: 
+
+### Browser 1: **Chrome**
+### Browser 2: **Internet Explorer**
+### Browser 3: **Firefox**
