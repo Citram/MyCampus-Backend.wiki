@@ -1,12 +1,12 @@
 ## Tested feature: __Edit event feature__
-**Tester**: 
+**Tester**: Sofia Dieguez
 
 **Hardware Specifications**
 * Model: 
 * CPU: 
 * Memory: 
 
-**Operating System Specification:
+**Operating System Specification**:
 * OS:
 * Version: 
 ### Browser 1: **Chrome**
@@ -28,7 +28,7 @@
 * CPU: 
 * Memory: 
 
-**Operating System Specification:
+**Operating System Specification**:
 * OS:
 * Version: 
 
@@ -44,7 +44,7 @@
 * CPU: 
 * Memory: 
 
-**Operating System Specification:
+**Operating System Specification**:
 * OS:
 * Version: 
 
