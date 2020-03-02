@@ -8,4 +8,6 @@ Details about how to test using django can be found [here](https://github.com/Ci
 
 Information on how to use MyCampus and the features it provides is listed in [here](https://github.com/Citram/MyCampus-Backend/wiki/How-to-use-MyCampus). 
 
+**Branch name convention**: sprint_#_feature
+
 #### [FAQ](https://github.com/Citram/mei-mapping-tool/wiki/FAQ) - Reporting an issue? Click [here](https://github.com/DDMAL/MyCampus-Backend/wiki/Issues)!
