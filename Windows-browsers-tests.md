@@ -15,8 +15,6 @@
 | ---------- | ------------- | ----------- |----------- |------|
 |  sof       | Event Name    |sof          |sofia       |Success|
 |  sofia      | Event Description  |test |TEST|Success|
-|  sofia      | Date  |March 5, 2020 midnight |March 3, 2020 midnight|**No change**|
-|  sofia      | Location|49|30|**No change**|
 |  sofia      | Fee|10.000|20.000|Success|
 |  sofia      | Fee|10.000|30|Success|
 
@@ -25,8 +23,6 @@
 | ---------- | ------------- | ----------- |----------- |------|
 |  SOFIA| Event Name    |SOFIA|aifos|Success|
 |  aifos| Event Description  |TEST|tset|Success|
-|  aifos| Date  |March 5, 2020 midnight |March 3, 2020 midnight|**No change**|
-|  aifos| Location|49|500|**No change**|
 |  aifos| Fee|0.000|101.000|Success|
 |  aifos| Fee|101.000|100|Success|
 
@@ -35,22 +31,20 @@
 | ---------- | ------------- | ----------- |----------- |------|
 |  sofia      | Event Name    |sofia         |SOFIA|Success|
 |  SOFIA| Event Description  |TEST|TEST123|Success|
-|  SOFIA| Date  |March 5, 2020 midnight |March 3, 2020 midnight|**No change**|
-|  SOFIA| Location|49|49000|**No change**|
 |  SOFIA| Fee|30.000|3000.000|Success|
 |  SOFIA| Fee|10.000|0000|Success|
 
 ## **Leave event feature**
-**Tester**: 
+**Tester**: Sofia Dieguez
 
 **Hardware Specifications**
-* Model: 
-* CPU: 
-* Memory: 
+* Model: Lenovo YOGA 920-13IKB
+* CPU: Intel(R) Core(TM) i7-8550U
+* Memory: 16.0 GB
 
 **Operating System Specification**:
-* OS:
-* Version: 
+* OS: Microsoft Windows Home
+* Version: 10.0.18363
 
 ### Browser 1: **Chrome**
 ### Browser 2: **Internet Explorer**
