@@ -54,9 +54,35 @@ The _3 editable attributes_ of an event are: event name, event description and e
 * OS: Microsoft Windows Home
 * Version: 10.0.18363
 
+**Additional Comments**:
+
+A **success** refers to the user successfully leaving an event. I.e. The "unjoin" button that was clicked changes back to "join".
+
+A **failure** refers to the user unsuccessfully leaving an event. I.e.: the "unjoin" button that was clicked remains: the user was unable to leave the event.
+
 ### Browser 1: **Chrome**
+
+| Event Name | Button status before leaving | Button status after leaving |Result|
+| ---------- | ------------- | ----------- |------|
+|  Test11      | Unjoin   | Join |Success|
+|  Test21| Unjoin   | Join |Success|
+|  Test31| Unjoin   | Join |Success|
+
 ### Browser 2: **Internet Explorer**
+
+| Event Name | Button status before leaving | Button status after leaving |Result|
+| ---------- | ------------- | ----------- |------|
+|  Test12     | Unjoin   | Join |Success|
+|  Test22| Unjoin   | Join |Success|
+|  Test32| Unjoin   | Join |Success|
+
 ### Browser 3: **Firefox**
+
+| Event Name | Button status before leaving | Button status after leaving |Result|
+| ---------- | ------------- | ----------- |------|
+|  Test13      | Unjoin   | Join |Success|
+|  Test23| Unjoin   | Join |Success|
+|  Test33| Unjoin   | Join |Success|
 
 ## **Join event feature**
 **Tester**: 
