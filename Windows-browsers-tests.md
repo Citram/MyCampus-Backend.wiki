@@ -62,7 +62,7 @@ A **failure** refers to the user unsuccessfully joining an event. I.e.: the "joi
 
 ### Browser 1: **Chrome**
 
-| Event Name | Button status before leaving | Button status after leaving |Result|
+| Event Name | Button status before joining | Button status after joining |Result|
 | ---------- | ------------- | ----------- |------|
 |  Test11      | Join   | Join |Failure|
 |  Test21|Join   | Join |Failure|
@@ -70,7 +70,7 @@ A **failure** refers to the user unsuccessfully joining an event. I.e.: the "joi
 
 ### Browser 2: **Internet Explorer**
 
-| Event Name | Button status before leaving | Button status after leaving |Result|
+| Event Name | Button status before joining | Button status after joining |Result|
 | ---------- | ------------- | ----------- |------|
 |  Test12     | Join   | Join |Failure|
 |  Test22| Join   | Join |Failure|
@@ -78,7 +78,7 @@ A **failure** refers to the user unsuccessfully joining an event. I.e.: the "joi
 
 ### Browser 3: **Firefox**
 
-| Event Name | Button status before leaving | Button status after leaving |Result|
+| Event Name | Button status before joining | Button status after joining |Result|
 | ---------- | ------------- | ----------- |------|
 |  Test13      | Join   | Join |Failure|
 |  Test23| Join   | Join |Failure|
