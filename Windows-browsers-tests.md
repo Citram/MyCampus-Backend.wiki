@@ -42,7 +42,7 @@ The _3 editable attributes_ of an event are: event name, event description and e
 |  SOFIA| Fee|30.000|3000.000|Success|
 |  SOFIA| Fee|10.000|0000|Success|
 
-## **Leave event feature**
+## **Join event feature**
 **Tester**: Sofia Dieguez
 
 **Hardware Specifications**
@@ -56,35 +56,35 @@ The _3 editable attributes_ of an event are: event name, event description and e
 
 **Additional Comments**:
 
-A **success** refers to the user successfully leaving an event. I.e. The "unjoin" button that was clicked changes back to "join".
+A **success** refers to the user successfully joining an event. I.e. The "join" button that was clicked changes to "unjoin".
 
-A **failure** refers to the user unsuccessfully leaving an event. I.e.: the "unjoin" button that was clicked remains: the user was unable to leave the event.
+A **failure** refers to the user unsuccessfully joining an event. I.e.: the "join" button that was clicked remains: the user was unable to join the event.
 
 ### Browser 1: **Chrome**
 
 | Event Name | Button status before leaving | Button status after leaving |Result|
 | ---------- | ------------- | ----------- |------|
-|  Test11      | Unjoin   | Join |Success|
-|  Test21| Unjoin   | Join |Success|
-|  Test31| Unjoin   | Join |Success|
+|  Test11      | Join   | Join |Failure|
+|  Test21|Join   | Join |Failure|
+|  Test31| Join   | Join |Failure|
 
 ### Browser 2: **Internet Explorer**
 
 | Event Name | Button status before leaving | Button status after leaving |Result|
 | ---------- | ------------- | ----------- |------|
-|  Test12     | Unjoin   | Join |Success|
-|  Test22| Unjoin   | Join |Success|
-|  Test32| Unjoin   | Join |Success|
+|  Test12     | Join   | Join |Failure|
+|  Test22| Join   | Join |Failure|
+|  Test32| Join   | Join |Failure|
 
 ### Browser 3: **Firefox**
 
 | Event Name | Button status before leaving | Button status after leaving |Result|
 | ---------- | ------------- | ----------- |------|
-|  Test13      | Unjoin   | Join |Success|
-|  Test23| Unjoin   | Join |Success|
-|  Test33| Unjoin   | Join |Success|
+|  Test13      | Join   | Join |Failure|
+|  Test23| Join   | Join |Failure|
+|  Test33| Join   | Join |Failure|
 
-## **Join event feature**
+## **Leave event feature**
 **Tester**: Yi Heng Liu
 
 **Hardware Specifications**
