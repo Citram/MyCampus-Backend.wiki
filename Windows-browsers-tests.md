@@ -16,7 +16,7 @@ A **success** refers to a change that persisted after edit form submission and p
 
 A **failure** refers to a change that did not persist after edit form submission and page reload.
 
-The __3 editable attributes__ of an event are: event name, event description and event fee.
+The _3 editable attributes_ of an event are: event name, event description and event fee.
 
 ### Browser 1: **Chrome**
 | Event Name | Field to Edit | Before Edit | Desired modification|Result|
