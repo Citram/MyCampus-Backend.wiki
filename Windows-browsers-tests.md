@@ -56,33 +56,34 @@ The _3 editable attributes_ of an event are: event name, event description and e
 
 **Additional Comments**:
 
-A **success** refers to the user successfully joining an event. I.e. The "join" button that was clicked changes to "unjoin".
+A **success** refers to the user successfully joining an event. I.e. The number of attendees grows after clicking the "Join" button
 
-A **failure** refers to the user unsuccessfully joining an event. I.e.: the "join" button that was clicked remains: the user was unable to join the event.
+A **failure** refers to the user unsuccessfully joining an event. I.e.: The number of attendees is left unchanged after clicking the "Join" button 
 
 ### Browser 1: **Chrome**
 
-| Event Name | Button status before joining | Button status after joining |Result|
+| Event Name | Attendees before joining | Attendees after joining |Result|
 | ---------- | ------------- | ----------- |------|
-|  Test11      | Join   | Join |Failure|
-|  Test21|Join   | Join |Failure|
-|  Test31| Join   | Join |Failure|
+|  Test11      | 4| 5|Success|
+|  Test21|2| 3|Success|
+|  Test31| 1| 2|Success|
 
+Comments: When clicking on "join",  
 ### Browser 2: **Internet Explorer**
 
-| Event Name | Button status before joining | Button status after joining |Result|
+| Event Name | Attendees before joining | Attendees after joining |Result|
 | ---------- | ------------- | ----------- |------|
-|  Test12     | Join   | Join |Failure|
-|  Test22| Join   | Join |Failure|
-|  Test32| Join   | Join |Failure|
+|  Test12     | 1| 2|Success|
+|  Test22| 3| 4|Success|
+|  Test32| 2| 3|Success|
 
 ### Browser 3: **Firefox**
 
-| Event Name | Button status before joining | Button status after joining |Result|
+| Event Name | Attendees before joining | Attendees after joining |Result|
 | ---------- | ------------- | ----------- |------|
-|  Test13      | Join   | Join |Failure|
-|  Test23| Join   | Join |Failure|
-|  Test33| Join   | Join |Failure|
+|  Test13      | 4| 5|Success|
+|  Test23| 1| 2|Success|
+|  Test33| 2| 3|Succes|
 
 ## **Leave event feature**
 **Tester**: Yi Heng Liu
