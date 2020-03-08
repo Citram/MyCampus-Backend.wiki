@@ -85,7 +85,7 @@ A **failure** refers to the user unsuccessfully leaving an event. I.e.: the "unj
 |  Test33| Unjoin   | Join |Success|
 
 ## **Join event feature**
-**Tester**: 
+**Tester**: Yi Heng Liu
 
 **Hardware Specifications**
 * Model: 
