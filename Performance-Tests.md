@@ -2,7 +2,7 @@
 
 This wiki provides general information for the performance tests for leaving and joining event on MyCampus
 
-* how to use this test-suite
+* joining/leaving event: 30 browsers open simultaneously-takes 0.7 seconds
 * guide how to record test cases for the MyCampus test suite
 * formal criteria for good test cases
 * all other relevant community processes
@@ -13,4 +13,4 @@ This wiki provides general information for the performance tests for leaving and
 
 ## See Also
 
-* [[Continuous Monitoring]]
+* [[Testing]]
