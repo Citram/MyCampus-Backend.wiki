@@ -1,3 +1,56 @@
+## Tested feature: __Query event list feature__
+**Tester**: Sofia Dieguez
+
+**Hardware Specifications**
+* Model: Lenovo YOGA 920-13IKB
+* CPU: Intel(R) Core(TM) i7-8550U
+* Memory: 16.0 GB
+
+**Operating System Specification**:
+* OS: Microsoft Windows Home
+* Version: 10.0.18363
+
+**Additional Comments**:
+The search bar **only** outputs the results of matching strings in the **event title**. (I.e. it will not output any matches from the event description/ attributes)
+
+List of events in the "All Events" tab:
+
+1. NOICEE
+2. aifos
+3. Movie
+4. Chickenlol
+5. ECSE428
+6. test1
+7. 123changess
+
+### Browser 1: **Chrome**
+| Searched string | Events displayed |
+| ---------- | -------------|
+|  a       | aifos, 123changess  | 
+|  x      | N/A  |
+|  O      | NOICEE, aifos, Movie, Chickenlol|
+|  o      | NOICEE, aifos, Movie, Chickenlol|
+|  ECSE428     | ECSE428|
+
+### Browser 2: **Internet Explorer**
+| Searched string | Events displayed |
+| ---------- | -------------|
+|  a       | aifos, 123changess  | 
+|  x      | N/A  |
+|  O      | NOICEE, aifos, Movie, Chickenlol|
+|  o      | NOICEE, aifos, Movie, Chickenlol|
+|  ECSE428     | ECSE428|
+
+
+### Browser 3: **Firefox**
+| Searched string | Events displayed |
+| ---------- | -------------|
+|  a       | aifos, 123changess  | 
+|  x      | N/A  |
+|  O      | NOICEE, aifos, Movie, Chickenlol|
+|  o      | NOICEE, aifos, Movie, Chickenlol|
+|  ECSE428     | ECSE428|
+
 ## Tested feature: __Edit event feature__
 **Tester**: Sofia Dieguez
 
