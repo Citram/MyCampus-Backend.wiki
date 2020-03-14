@@ -13,7 +13,7 @@
 **Additional Comments**:
 The search bar **only** outputs the results of matching strings in the **event title**. (I.e. it will not output any matches from the event description/ attributes)
 
-List of events in the "All Events" tab:
+**List of events in the "All Events" tab:**
 
 1. NOICEE
 2. aifos
