@@ -89,13 +89,13 @@ Comments: When clicking on "join",
 **Tester**: Yi Heng Liu
 
 **Hardware Specifications**
-* Model: 
-* CPU: 
-* Memory: 
+* Model: Dell XPS-13 7390 2-in-1
+* CPU: Intel(R) Core(TM) i7-1065G7
+* Memory: 16.0 GB
 
 **Operating System Specification**:
-* OS:
-* Version: 
+* OS: Microsoft Windows 10 Home
+* Version: 10.0.18363 Build 18363
 
 ### Browser 1: **Chrome**
 ### Browser 2: **Internet Explorer**
